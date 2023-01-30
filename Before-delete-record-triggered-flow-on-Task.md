@@ -1,0 +1,12 @@
+![before delete 1](https://user-images.githubusercontent.com/77618420/215441968-a13a0a9a-8361-4ebc-92c9-63fea5ee7b34.jpg)
+![before delete 2](https://user-images.githubusercontent.com/77618420/215442029-41486a72-1fa5-45ab-a641-3d418182a820.jpg)
+![update](https://user-images.githubusercontent.com/77618420/215442062-a51501ac-3a66-483c-88b1-2579173ac029.jpg)
+![initial conditions](https://user-images.githubusercontent.com/77618420/215442082-20a2e188-7aa0-46c6-8e84-33eb17860505.jpg)
+![get tasks](https://user-images.githubusercontent.com/77618420/215442123-9d679dee-f8b0-4e11-a139-83bc0a374bec.jpg)
+![collection filter](https://user-images.githubusercontent.com/77618420/215442138-9a9b9045-db07-4ec7-aaa4-24a3ef53444b.jpg)
+![assignment](https://user-images.githubusercontent.com/77618420/215442149-42ad2c6b-50a7-45ce-98be-99e246499937.jpg)
+![getR
+![update account 1](https://user-images.githubusercontent.com/77618420/215442228-cebd1bd5-d2ae-411a-87bc-4b5c06e308ca.jpg)
+ecordType](https://user-images.githubusercontent.com/77618420/215442205-3c96dc47-8a57-42ca-8ae3-3a4c14e4973b.jpg)
+![update account 2](https://user-images.githubusercontent.com/77618420/215442242-73fee446-85ad-4080-9743-143bb9e39dc2.jpg)
+![update account 3](https://user-images.githubusercontent.com/77618420/215442255-50cdba9f-6a35-4532-9797-4f8748c21126.jpg)
