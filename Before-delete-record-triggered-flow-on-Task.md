@@ -6,6 +6,8 @@
 ![collection filter](https://user-images.githubusercontent.com/77618420/215442138-9a9b9045-db07-4ec7-aaa4-24a3ef53444b.jpg)
 ![assignment](https://user-images.githubusercontent.com/77618420/215442149-42ad2c6b-50a7-45ce-98be-99e246499937.jpg)
 ![subtract 1](https://user-images.githubusercontent.com/77618420/215447637-b309ce14-0aa2-41b6-8c56-27f312f71532.jpg)
+![getCallsFormula](https://user-images.githubusercontent.com/77618420/215865325-c989d704-b95d-43a1-ab1e-f9785e7e6f43.jpg)
+
 ![getRecordType](https://user-images.githubusercontent.com/77618420/215447656-b027d5e0-5db3-4fea-a2ec-073d7b274f82.jpg)
 
 ![update account 1](https://user-images.githubusercontent.com/77618420/215442228-cebd1bd5-d2ae-411a-87bc-4b5c06e308ca.jpg)
