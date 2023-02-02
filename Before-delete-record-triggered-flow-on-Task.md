@@ -8,7 +8,7 @@
 ![subtract 1](https://user-images.githubusercontent.com/77618420/215447637-b309ce14-0aa2-41b6-8c56-27f312f71532.jpg)
 ![getCallsFormula](https://user-images.githubusercontent.com/77618420/215865325-c989d704-b95d-43a1-ab1e-f9785e7e6f43.jpg)
 
-![getRecordType](https://user-images.githubusercontent.com/77618420/215447656-b027d5e0-5db3-4fea-a2ec-073d7b274f82.jpg)
+![get record type](https://user-images.githubusercontent.com/77618420/216310936-3e2fd383-6ce4-4cde-a0b8-3879d8ad65ff.jpg)
 
 ![update account 1](https://user-images.githubusercontent.com/77618420/215442228-cebd1bd5-d2ae-411a-87bc-4b5c06e308ca.jpg)
 ![update account 2](https://user-images.githubusercontent.com/77618420/215442242-73fee446-85ad-4080-9743-143bb9e39dc2.jpg)
