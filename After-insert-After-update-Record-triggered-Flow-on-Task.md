@@ -13,7 +13,8 @@
 
 ![assignment](https://user-images.githubusercontent.com/77618420/215223722-50cbfbcd-a45b-4403-8fb1-cb448d920179.jpg)
 
-![get record type](https://user-images.githubusercontent.com/77618420/215223743-869a8966-fad9-4822-b46b-e847924ecf0f.jpg)
+![get record type](https://user-images.githubusercontent.com/77618420/216310797-a908160e-0f43-4f04-8962-273affb08cb9.jpg)
+
 
 ![update account1](https://user-images.githubusercontent.com/77618420/215223749-aeba15bd-a164-4159-ac71-4d48471161fe.jpg)
 
